@@ -1,0 +1,9 @@
+project: savantenvs/spectrwm
+target: bar
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bar/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bar
+    libfuzzer: true
+    timeout: 10
